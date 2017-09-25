@@ -2,7 +2,7 @@
 
 usermeta表中增加记录 meta_key=study_class, meta_value为对应的班级id
 
-**- 老师负责那个班级 **
+**- 老师负责那个班级**
 
 usermeta表中增加记录 meta_key=teach_class, meta_value为对应的班级id
 
