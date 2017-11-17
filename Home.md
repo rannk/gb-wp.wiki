@@ -16,3 +16,6 @@ class_tag 班级标签，唯一，区分班级
 
 students_count 学生总数统计
 
+**- 设置学生博客访问密码**
+
+usermeta表中增加记录 meta_key=gb_visit_pwd
